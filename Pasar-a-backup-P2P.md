@@ -1,0 +1,1 @@
+Este procedimiento explica como pasar a backup o P2P dependiendo que tipo de conectividad tenga seteado.
